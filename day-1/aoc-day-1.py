@@ -1,0 +1,1 @@
+print("Hello, AOC Day 1!")
